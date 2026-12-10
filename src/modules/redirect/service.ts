@@ -26,11 +26,12 @@ class RedirectModuleService extends MedusaService({
 }) {
   protected readonly options_: RedirectModuleOptions;
 
+  // Medusa passes (container, options); both go on to MedusaService.
   constructor(
-    container: Record<string, unknown>,
-    options: RedirectModuleOptions = {},
+    ...args: [Record<string, unknown>, RedirectModuleOptions?, ...unknown[]]
   ) {
-    super(...arguments);
+    super(...args);
+    const [, options = {}] = args;
     this.options_ = options;
   }
 
