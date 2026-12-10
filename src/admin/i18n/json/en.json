@@ -1,0 +1,68 @@
+{
+  "topojsRedirects": {
+    "menu": "Redirects",
+    "title": "Redirects",
+    "subtitle": "Send visitors of old URLs to new ones. Product, category and collection handle changes add one automatically.",
+    "create": "Create redirect",
+    "createHint": "A redirect to a path that is itself redirected goes straight to the final page, and redirects to this path are updated, so there are no chains.",
+    "edit": "Edit redirect",
+    "empty": "No redirects yet.",
+    "emptyHint": "Create one, import a CSV, or change a product's handle.",
+    "noResults": "No redirects match your search.",
+    "columns": {
+      "path": "From",
+      "target": "To",
+      "statusCode": "Type"
+    },
+    "fields": {
+      "path": "From",
+      "pathTooltip": "The storefront path visitors arrive at, without the domain.",
+      "pathHint": "Matched without case, trailing slash or query string, e.g. /products/old-shirt.",
+      "target": "To",
+      "targetHint": "A storefront path (/products/shirt) or a full URL (https://…).",
+      "statusCode": "Type",
+      "statusCodeHint": "Use permanent (301) for pages that moved for good, so search engines move their ranking."
+    },
+    "statusCodes": {
+      "301": "301 · Permanent",
+      "302": "302 · Temporary",
+      "307": "307 · Temporary (keeps method)",
+      "308": "308 · Permanent (keeps method)"
+    },
+    "deletePrompt": {
+      "title": "Delete redirect?",
+      "description": "Visitors of {{path}} will get the page there, or a not found page.",
+      "confirm": "Delete"
+    },
+    "toast": {
+      "saved": "Redirect saved",
+      "deleted": "Redirect deleted",
+      "saveFailed": "The redirect could not be saved: {{message}}",
+      "deleteFailed": "The redirect could not be deleted: {{message}}",
+      "loadFailed": "Redirects could not be loaded: {{message}}"
+    },
+    "import": {
+      "action": "Import",
+      "title": "Import redirects",
+      "hint": "A CSV or JSON file with path, target and status_code (optional) for each redirect. Shopify's redirect export (Redirect from, Redirect to) works as it is. Rows that can't be imported are skipped and listed before you import.",
+      "pick": "Choose file",
+      "rows_one": "{{count}} redirect",
+      "rows_other": "{{count}} redirects",
+      "skipped_one": "{{count}} row skipped (line {{lines}})",
+      "skipped_other": "{{count}} rows skipped (lines {{lines}})",
+      "replaceHint": "A path that already has a redirect gets the one from the file.",
+      "submit": "Import",
+      "success_one": "{{count}} redirect imported",
+      "success_other": "{{count}} redirects imported",
+      "readFailed": "The file could not be read: {{message}}",
+      "failed": "The redirects could not be imported: {{message}}",
+      "uploadTitle": "Upload a CSV or JSON file",
+      "templateTitle": "Unsure about the format?",
+      "templateHint": "Download a template and fill it in."
+    },
+    "errors": {
+      "pathRequired": "Enter the path to redirect.",
+      "targetRequired": "Enter where to send visitors."
+    }
+  }
+}

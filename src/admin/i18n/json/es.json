@@ -1,0 +1,68 @@
+{
+  "topojsRedirects": {
+    "menu": "Redirecciones",
+    "title": "Redirecciones",
+    "subtitle": "Envía a quien visite una URL antigua a la nueva. Al cambiar el handle de un producto, categoría o colección se añade una automáticamente.",
+    "create": "Crear redirección",
+    "createHint": "Si el destino ya redirige a otra página, se guarda directamente la página final, y las redirecciones que apuntaban a esta ruta se actualizan, así que no hay cadenas.",
+    "edit": "Editar redirección",
+    "empty": "Todavía no hay redirecciones.",
+    "emptyHint": "Crea una, importa un CSV o cambia el handle de un producto.",
+    "noResults": "Ninguna redirección coincide con la búsqueda.",
+    "columns": {
+      "path": "Desde",
+      "target": "Hacia",
+      "statusCode": "Tipo"
+    },
+    "fields": {
+      "path": "Desde",
+      "pathTooltip": "La ruta de la tienda a la que llegan las visitas, sin el dominio.",
+      "pathHint": "Coincide sin distinguir mayúsculas, barra final ni parámetros, p. ej. /products/camisa-antigua.",
+      "target": "Hacia",
+      "targetHint": "Una ruta de la tienda (/products/camisa) o una URL completa (https://…).",
+      "statusCode": "Tipo",
+      "statusCodeHint": "Usa permanente (301) para páginas que se han movido para siempre, así los buscadores trasladan su posicionamiento."
+    },
+    "statusCodes": {
+      "301": "301 · Permanente",
+      "302": "302 · Temporal",
+      "307": "307 · Temporal (mantiene el método)",
+      "308": "308 · Permanente (mantiene el método)"
+    },
+    "deletePrompt": {
+      "title": "¿Eliminar la redirección?",
+      "description": "Quien visite {{path}} verá la página que haya ahí, o una página de no encontrado.",
+      "confirm": "Eliminar"
+    },
+    "toast": {
+      "saved": "Redirección guardada",
+      "deleted": "Redirección eliminada",
+      "saveFailed": "No se ha podido guardar la redirección: {{message}}",
+      "deleteFailed": "No se ha podido eliminar la redirección: {{message}}",
+      "loadFailed": "No se han podido cargar las redirecciones: {{message}}"
+    },
+    "import": {
+      "action": "Importar",
+      "title": "Importar redirecciones",
+      "hint": "Un CSV o JSON con path, target y status_code (opcional) para cada redirección. La exportación de redirecciones de Shopify (Redirect from, Redirect to) sirve tal cual. Las filas que no se pueden importar se omiten y se indican antes de importar.",
+      "pick": "Elegir archivo",
+      "rows_one": "{{count}} redirección",
+      "rows_other": "{{count}} redirecciones",
+      "skipped_one": "{{count}} fila omitida (línea {{lines}})",
+      "skipped_other": "{{count}} filas omitidas (líneas {{lines}})",
+      "replaceHint": "Si una ruta ya tiene redirección, se sustituye por la del archivo.",
+      "submit": "Importar",
+      "success_one": "{{count}} redirección importada",
+      "success_other": "{{count}} redirecciones importadas",
+      "readFailed": "No se ha podido leer el archivo: {{message}}",
+      "failed": "No se han podido importar las redirecciones: {{message}}",
+      "uploadTitle": "Sube un archivo CSV o JSON",
+      "templateTitle": "¿Dudas con el formato?",
+      "templateHint": "Descarga una plantilla y rellénala."
+    },
+    "errors": {
+      "pathRequired": "Indica la ruta que quieres redirigir.",
+      "targetRequired": "Indica adónde enviar a las visitas."
+    }
+  }
+}
